@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary-color: #17332E;
+    --primary-light: #F7F4EE;
+    --white: #FFFFFF;
+    --muted-grey: #577069;
+    --accent-green: #175A4C;
+    --light-green: #C8DFD4;
+    --body-font: "Inter", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--primary-light);
+    font-family: var(--body-font);
+    color: var(--primary-color);
+}
+
+.container {
+    width: 70%;
+    margin: 0 auto;
+}
+
+/* ---------- HEADER ---------- */
+
+header {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+    width: 100%;
+}
+
+.logo {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 1.5rem 0;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--accent-green);
+    color: var(--white);
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+.logo-name {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.menu {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    text-align: right;
+    align-self: center;
+}
+
+.menu-list {
+    list-style: none;
+}
+
+.menu-list li {
+    display: inline-block;
+    margin-left: 1.5rem;
+}
+
+.menu-list li a {
+    text-decoration: none;
+    color: var(--accent-green);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.menu-list li a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    grid-column: 1/3;
+    grid-row: 2/3;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    margin: 3rem 0;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-text h1 span {
+    display: block;
+    color: var(--accent-green);
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 1.5rem 0 0.5rem;
+}
+
+.hero-description {
+    color: var(--muted-grey);
+    margin-bottom: 2rem;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: var(--accent-green);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.7rem 1.5rem;
+    border-radius: 20px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 120px;
+    cursor: pointer;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* ---------- SECTIONS ---------- */
+
+section {
+    margin: 2.5rem 0;
+}
+
+.section-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--accent-green);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.main-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+}
+
+.about {
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.about .main-title {
+    font-size: 1.5rem;
+}
+
+.about-text {
+    color: var(--muted-grey);
+    line-height: 1.6;
+}
+
+.experience-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.experience-list li {
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.experience-company {
+    font-size: 1.1rem;
+}
+
+.experience-company::before {
+    content: "● ";
+    color: var(--accent-green);
+}
+
+.experience-role,
+.education-field {
+    color: var(--accent-green);
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0.3rem 0 1rem;
+}
+
+.experience-text,
+.education-text {
+    color: var(--muted-grey);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.education-skills,
+.strengths-languages {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.education-school {
+    background-color: var(--white);
+    border-radius: 16px 16px 0 0;
+    padding: 1.5rem 1.5rem 0;
+    font-size: 1.1rem;
+}
+
+.education-field {
+    background-color: var(--white);
+    padding: 0.3rem 1.5rem 1rem;
+    margin: 0;
+}
+
+.education-text {
+    background-color: var(--white);
+    border-radius: 0 0 16px 16px;
+    padding: 0 1.5rem 1.5rem;
+}
+
+.skills-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.strengths,
+.languages {
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.strengths-list,
+.languages-list {
+    list-style: none;
+}
+
+.strengths-list li,
+.languages-list li {
+    display: inline-block;
+    font-weight: 700;
+}
+
+.strengths-list li:not(:last-child)::after,
+.languages-list li:not(:last-child)::after {
+    content: "\00a0·\00a0";
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: repeat(2, auto);
+    background-color: var(--accent-green);
+    color: var(--white);
+    border-radius: 16px;
+    padding: 2rem;
+    margin: 3rem 0;
+}
+
+footer .section-label {
+    color: var(--light-green);
+}
+
+.contact-list {
+    list-style: none;
+}
+
+.contact-list li {
+    margin: 0.5rem 0;
+    color: var(--light-green);
+}
+
+.contact-list li a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.footer-star {
+    text-align: right;
+    align-self: center;
+}
+
+.footer-star i {
+    font-size: 4rem;
+    color: #000000;
+}
+
+.copyright {
+    grid-column: 1/3;
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.8rem;
+    color: var(--light-green);
+}
+
+/* ---------- TELEFON ---------- */
+
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(2, auto);
+        gap: 2rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-image img {
+        height: 380px;
+    }
+
+    .experience-list,
+    .education-skills,
+    .strengths-languages {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-star {
+        text-align: left;
+    }
+}
